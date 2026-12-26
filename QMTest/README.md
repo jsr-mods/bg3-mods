@@ -1,6 +1,10 @@
 # QMTest
 
-Teleport spells to main-story characters: Alfira, Halsin, Cazador Szarr, Auntie Ethel, Glut, Hope, Isobel Thorm, Jaheira, Ketheric Thorm, Minsc, Minthara, Nightsong, Viconia DeVir. Plus Back - returns you where you stood before the last teleport.
+Teleport spells to story characters: Alfira, Halsin, Cazador Szarr, Auntie Ethel, Glut, Hope, Isobel Thorm, Jaheira, Ketheric Thorm, Minsc, Minthara, Nightsong, Viconia DeVir.
+
+Plus "Back" spell returns you where you stood before the last teleport.
+
+The teleportation effect depends heavily on the current game act and the target’s state. In some cases, the teleportation result may be unexpected.
 
 Version: 1.0.0.67 (Version64 72057594037928003)
 
