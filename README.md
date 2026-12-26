@@ -5,7 +5,7 @@ compiled Osiris story + standard pak data.
 
 | Mod | What it does |
 |-----|--------------|
-| [QMTest](QMTest/) | Teleport spells to main-story characters (Alfira, Halsin, Ketheric, Cazador, Isobel, Nightsong and more) with act travel, plus **Back** - returns you where you stood before the last teleport. Character portrait spell icons. English / Russian. |
+| [QMTest](QMTest/) | Teleport spells to story characters: Alfira, Halsin, Cazador Szarr, Auntie Ethel, Glut, Hope, Isobel Thorm, Jaheira, Ketheric Thorm, Minsc, Minthara, Nightsong, Viconia DeVir.Plus "Back" spell returns you where you stood before the last teleport.The teleportation effect depends heavily on the current game act and the target’s state. In some cases, the teleportation result may be unexpected.
 | [QuestMarkers](QuestMarkers/) | Journal-style map markers for quest and reward-giver NPCs - the "!" marks on the world map, minimap and over characters' heads. |
 
 ## Install
