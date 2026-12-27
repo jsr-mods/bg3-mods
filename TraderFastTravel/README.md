@@ -1,8 +1,8 @@
 # TraderFastTravel
 
-Teleport spells to traders: Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Quartermaster Talli, Figaro Pennygood, Entharl Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther. Plus Back - returns you where you stood before the last teleport.
+All-in-one fast travel: 12 main-story characters (Alfira, Halsin, Jaheira, Isobel, Ketheric, Nightsong, Cazador, Minthara, Minsc, Glut, Hope, Viconia) + 16 traders (Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Quartermaster Talli, Figaro Pennygood, Entharl Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther). Plus Back - returns you where you stood before the last teleport.
 
-Version: 1.0.0.6 (Version64 72057594037927942)
+Version: 1.0.0.7 (Version64 72057594037927943)
 
 ## Install
 
