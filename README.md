@@ -5,9 +5,9 @@ compiled Osiris story + standard pak data.
 
 | Mod | What it does |
 |-----|--------------|
-| [StoryCharactersFastTravel](StoryCharactersFastTravel/) | Teleport spells to main-story characters (Alfira, Halsin, Ketheric, Cazador, Isobel, Nightsong and more) with act travel, plus **Back** - returns you where you stood before the last teleport. Character portrait spell icons. English / Russian. |
+| [StoryCharactersFastTravel](StoryCharactersFastTravel/) | Teleport spells to 13 main-story characters (Alfira, Halsin, Ketheric, Cazador, Isobel, Nightsong, Minthara, Jaheira, Minsc, Viconia, Glut, Hope, Auntie Ethel) with act tracking, plus **Back** - returns you where you stood before the last teleport. Character portrait spell icons. English / Russian. |
 | [QuestMarkers](QuestMarkers/) | Journal-style map markers for quest and reward-giver NPCs - the "!" marks on the world map, minimap and over characters' heads. |
-| [TraderFastTravel](TraderFastTravel/) | Teleport spells to 16 traders across all acts (Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Quartermaster Talli, Figaro Pennygood, Entharl Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther) with act travel, plus **Back** - returns you where you stood before the last teleport. In-game portrait spell icons. English / Russian. |
+| [TraderFastTravel](TraderFastTravel/) | Teleport spells to 16 traders across all acts (Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Quartermaster Talli, Figaro Pennygood, Entharl Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther) with act tracking, plus **Back** - returns you where you stood before the last teleport. In-game portrait spell icons. English / Russian. |
 
 ## Install
 
@@ -18,6 +18,11 @@ compiled Osiris story + standard pak data.
    `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Mods`
    and add it to the load order in `PlayerProfiles\Public\modsettings.lsx`
    (BG3 Mod Manager does this for you).
+
+The two fast-travel mods are also on mod.io - installable directly from the
+in-game Mod Manager:
+[Story Characters Fast Travel](https://mod.io/g/baldursgate3/m/qmtest) |
+[Trader Fast Travel](https://mod.io/g/baldursgate3/m/trader-fast-travel)
 
 ## Compatibility
 
