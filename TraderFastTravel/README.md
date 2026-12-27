@@ -2,7 +2,7 @@
 
 Teleport spells to traders: Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Fytz the Firecracker, Araj Oblodra, Lann Tarv, Quartermaster Talli, Figaro Pennygood, Arves, Entharl Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther. Plus Back - returns you where you stood before the last teleport.
 
-Version: 1.0.0.4 (Version64 72057594037927940)
+Version: 1.0.0.5 (Version64 72057594037927941)
 
 ## Install
 
