@@ -1,4 +1,4 @@
-# QMTest
+# QMTest Story Characters fast Travel
 
 Teleport spells to story characters: Alfira, Halsin, Cazador Szarr, Auntie Ethel, Glut, Hope, Isobel Thorm, Jaheira, Ketheric Thorm, Minsc, Minthara, Nightsong, Viconia DeVir.
 
