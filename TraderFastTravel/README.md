@@ -1,8 +1,8 @@
 # TraderFastTravel
 
-Teleport spells to 16 traders across all acts: Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Talli, Figaro, Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther. Plus Back.
+Teleport spells to traders. Plus &quot;Back&quot; spell returns you where you stood before the last teleport. The teleportation effect depends heavily on the current game act and the target’s state. In some cases, the teleportation result may be unexpected.
 
-Version: 1.0.0.13 (Version64 72057594037927949)
+Version: 1.0.0.14 (Version64 72057594037927950)
 
 ## Install
 
