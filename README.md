@@ -7,6 +7,7 @@ compiled Osiris story + standard pak data.
 |-----|--------------|
 | [QMTest](QMTest/) | Teleport spells to main-story characters (Alfira, Halsin, Ketheric, Cazador, Isobel, Nightsong and more) with act travel, plus **Back** - returns you where you stood before the last teleport. Character portrait spell icons. English / Russian. |
 | [QuestMarkers](QuestMarkers/) | Journal-style map markers for quest and reward-giver NPCs - the "!" marks on the world map, minimap and over characters' heads. |
+| [TraderFastTravel](TraderFastTravel/) | Teleport spells to 18 traders across all acts (Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Derryth, Fytz, Araj Oblodra, Talli, Figaro, Danthelon, Popper, Lady Esther and more) with act travel, plus **Back** - returns you where you stood before the last teleport. Trader portrait spell icons. English / Russian. |
 
 ## Install
 
