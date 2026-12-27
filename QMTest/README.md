@@ -2,7 +2,7 @@
 
 Teleport spells to main-story characters: Alfira, Halsin, Cazador Szarr, Auntie Ethel, Glut, Hope, Isobel Thorm, Jaheira, Ketheric Thorm, Minsc, Minthara, Nightsong, Viconia DeVir. Plus Back - returns you where you stood before the last teleport.
 
-Version: 1.0.0.69 (Version64 72057594037928005)
+Version: 1.0.0.70 (Version64 72057594037928006)
 
 ## Install
 

@@ -2,7 +2,7 @@
 
 Teleport spells to 16 traders across all acts: Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Talli, Figaro, Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther. Plus Back.
 
-Version: 1.0.0.11 (Version64 72057594037927947)
+Version: 1.0.0.12 (Version64 72057594037927948)
 
 ## Install
 
