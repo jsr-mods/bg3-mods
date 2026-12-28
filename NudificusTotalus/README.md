@@ -5,7 +5,7 @@ Undressing non romance characters could make game difficult to play seriously, s
 
 About 2100 models can be presented in their natural form.
 
-Version: 1.0.0.60 (Version64 36028797018964027)
+Version: 1.0.0.61 (Version64 72057594037927997)
 
 ## Install
 
