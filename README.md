@@ -5,9 +5,9 @@ compiled Osiris story + standard pak data.
 
 | Mod | What it does |
 |-----|--------------|
-| [StoryCharactersFastTravel](StoryCharactersFastTravel/) | Teleport spells to 13 main-story characters (Alfira, Halsin, Ketheric, Cazador, Isobel, Nightsong, Minthara, Jaheira, Minsc, Viconia, Glut, Hope, Auntie Ethel) with act tracking, plus **Back** - returns you where you stood before the last teleport. Character portrait spell icons. English / Russian. |
+| [StoryCharactersFastTravel](StoryCharactersFastTravel/) | Teleport spells to 23 story characters (Alfira, Arabella, Auntie Ethel, Sovereign Glut, Halsin, Kagha, Minthara, Mol, Nere, Zevlor,  Balthazar, Isobel, Jaheira, Ketheric Thorm, Nightsong, Yurgir, Cazador Szarr, Hope, Lorroakan, Minsc, Nine-Fingers Keene, Sarevok Anchev, Viconia DeVir) with act tracking, plus **Back** - returns you where you stood before the last teleport. Character portrait spell icons. English / Russian. |
 | [QuestMarkers](QuestMarkers/) | Journal-style map markers for quest and reward-giver NPCs - the "!" marks on the world map, minimap and over characters' heads. |
-| [TraderFastTravel](TraderFastTravel/) | Teleport spells to 16 traders across all acts (Arron, Auntie Ethel, Brem, Roah Moonglow, Dammon, Okta, Derryth Bonecloak, Araj Oblodra, Lann Tarv, Quartermaster Talli, Figaro Pennygood, Entharl Danthelon, Popper, Exxvikyap, Bumpnagel, Lady Esther) with act tracking, plus **Back** - returns you where you stood before the last teleport. In-game portrait spell icons. English / Russian. |
+| [TraderFastTravel](TraderFastTravel/) | Teleport spells to 17 traders across all acts (Arron, Ethel, Brem, Roah, Dammon, Okta, Derryth, Lady Esther, Araj Oblodra, Lann Tarv, Talli, Danthelon, Popper, Exxvikyap, Bumpnagel, Figaro, Helsik) with act tracking, plus **Back** - returns you where you stood before the last teleport. In-game portrait spell icons. English / Russian. |
 | [NudificusTotalus](NudificusTotalus/) | Four prank spells: **Nudificus** strips one character, **Vestificus** dresses them back, **Nudificus Totalus** / **Vestificus Totalus** do the same to everyone within 6 m. Permanent strips; nude copies keep their own face. Custom spell icons. English / Russian. Adult-content humour - not for serious playthroughs. |
 
 ## Install
