@@ -1,8 +1,8 @@
 # StoryCharactersFastTravel
 
-Teleport spells to story characters: Alfira, Halsin, Cazador Szarr, Auntie Ethel, Glut, Hope, Isobel Thorm, Jaheira, Ketheric Thorm, Minsc, Minthara, Nightsong, Viconia DeVir.Plus &quot;Back&quot; spell returns you where you stood before the last teleport.The teleportation effect depends heavily on the current game act and the target’s state. In some cases, the teleportation result may be unexpected.
+Teleport spells to 23 story characters incl. Arabella, Kagha, Zevlor, Mol, Nere, Sarevok, Yurgir, Balthazar + Back to your pre-teleport spot. Jumps only to seen, on-stage targets; refusals return you safely. Depends on act and target state.
 
-Version: 1.0.0.79 (Version64 72057594037928015)
+Version: 1.0.0.99 (Version64 72057594037928035)
 
 ## Install
 
