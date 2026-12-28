@@ -1,0 +1,15 @@
+# NudificusTotalus
+
+The mod contains unforgivable spells that affect Only adult characters.
+Undressing non romance characters could make game difficult to play seriously, seriously.
+
+About 2100 models can be presented in their natural form.
+
+Version: 1.0.0.60 (Version64 36028797018964027)
+
+## Install
+
+1. Put NudificusTotalus.pak into the game's Mods folder (BG3 Mod Manager: Import + Export does this automatically).
+2. Enable the mod in BG3 Mod Manager and start the game.
+
+Four prank spells: Nudificus strips one character, Vestificus dresses them back; the Totalus versions do the same to everyone within 6 m. Permanent strips; nude copies keep their own face. Vanilla Osiris, no Script Extender. English / Russian. Contains adult-content humour - not for serious playthroughs.
