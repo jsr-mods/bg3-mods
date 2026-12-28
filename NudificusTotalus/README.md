@@ -1,9 +1,9 @@
 # NudificusTotalus
 
 The mod contains unforgivable spells that affect Only adult characters.
-Undressing non romance characters could make game difficult to play seriously, seriously. NSFW
+Undressing non romance characters could make game difficult to play seriously, seriously.
 
-About 2100 models can be presented in their natural form.
+About 2100 models can be presented in their natural form. NSFW
 
 Version: 1.0.0.61 (Version64 72057594037927997)
 
