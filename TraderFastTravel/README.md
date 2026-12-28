@@ -2,7 +2,7 @@
 
 Teleport spells to traders. Plus &quot;Back&quot; spell returns you where you stood before the last teleport. The teleportation effect depends heavily on the current game act and the target’s state. In some cases, the teleportation result may be unexpected.
 
-Version: 1.0.0.19 (Version64 72057594037927955)
+Version: 1.0.0.20 (Version64 72057594037927956)
 
 ## Install
 
