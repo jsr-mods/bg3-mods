@@ -2,7 +2,7 @@
 
 Teleport spells to 23 story characters incl. Arabella, Kagha, Zevlor, Mol, Nere, Sarevok, Yurgir, Balthazar + Back to your pre-teleport spot. Jumps only to seen, on-stage targets; refusals return you safely. Depends on act and target state.
 
-Version: 1.0.0.99 (Version64 72057594037928035)
+Version: 1.0.0.124 (Version64 72057594037928060)
 
 ## Install
 

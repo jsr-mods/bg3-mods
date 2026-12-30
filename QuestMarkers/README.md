@@ -2,7 +2,7 @@
 
 QuestMarkers: marks NPCs that offer a quest or a claimable reward. States: '!' + white beam = reward exists, not ready yet; '!' + red beam = ready to take now; no mark = reward taken or path closed; killing the NPC clears all marks. Pure vanilla (no Script Extender), fully dynamic - evaluated live from Osiris state, nothing persisted.
 
-Version: 1.0.0.14 (Version64 36028797018963982)
+Version: 1.0.0.15 (Version64 36028797018963983)
 
 ## Install
 
